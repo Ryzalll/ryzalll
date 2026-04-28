@@ -9,9 +9,6 @@
 ![](https://streak-stats.demolab.com/?user=ryzalll&theme=catppuccin_mocha&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ryzalll&theme=catppuccin_mocha&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ryzalll&theme=onedark&no-frame=true&no-bg=false&margin-w=4)
-
 ---
 [![](https://komarev.com/ghpvc/?username=ryzalll&icon=2&color=1)](https://visitcount.itsvg.in)
 
